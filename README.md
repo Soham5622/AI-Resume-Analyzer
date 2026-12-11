@@ -1,68 +1,235 @@
-<p><small>Best View in <a href="https://github.com/settings/appearance">Light Mode</a> and Desktop Site (Recommended)</small></p><br/>
+🌴 AI Resume Analyzer
 
-![AI-Resume-Analyzer](https://socialify.git.ci/deepakpadhi986/AI-Resume-Analyzer/image?description=1&descriptionEditable=5th%20Sem%20Final%20Year%20Project%20at%20Kirti%20M%20Doongursee%20College%20(2022%20-%2023)&font=Raleway&language=1&pattern=Plus&theme=Light)
+A Tool for Resume Analysis, Predictions and Recommendations
 
-<div align="center">
-  <h1>🌴 AI RESUME ANALYZER 🌴</h1>
-  <p>A Tool for Resume Analysis, Predictions and Recommendations</p>
-  <!-- Badges -->
-  <p>
-    <img src="https://img.shields.io/github/last-commit/deepakpadhi986/AI-Resume-Analyzer" alt="last update" />
-    <img src="https://badges.frapsoft.com/os/v2/open-source.svg?v=103" alt="open source" />
-    <img src="https://img.shields.io/github/languages/top/deepakpadhi986/AI-Resume-Analyzer?color=red" alt="language" />
-    <img src="https://img.shields.io/github/languages/code-size/deepakpadhi986/AI-Resume-Analyzer?color=informational" alt="code size" />
-    <a href="https://github.com/deepakpadhi986/AI-Resume-Analyzer/blob/main/LICENSE">
-      <img src="https://img.shields.io/github/license/deepakpadhi986/AI-Resume-Analyzer.svg?color=yellow" alt="license" />
-    </a>
-  </p>
-  
-  <!--links-->
-  <h4>
-    <a href="#preview-">View Demo</a>
-    <span> · </span>
-    <a href="#setup--installation-">Installation</a>
-    <span> · </span>
-    <a href="mailto:dnoobnerd@gmail.com?subject=I%20Want%20The%20Project%20Report%20of%20AI-RESUME-ANALYZER%20(2022%20 %2023)&body=Here%20Are%20My%20Details%20%F0%9F%98%89%0D%0A%0D%0AOrganization%2FCollege%20Name%3A%20%0D%0A%0D%0AFull%20Name%3A%20%0D%0A%0D%0AGitHub%20Profile%20%3A%20%0D%0A%0D%0AFrom%20where%20did%20you%20get%20to%20know%20about%20this%20project%3A%0D%0A%0D%0APurpose%20of%20asking%20project%20report%20(describe)%3A%0D%0A%0D%0A%0D%0AIf%20the%20above%20information%20satisfy%20your%20identity%20you%20will%20get%20the%20report%20to%20your%20email.">Project Report</a>
-  </h4>
-  <p>
-    <small align="justify">
-      Built with 🤍 by 
-      <a href="https://dnoobnerd.netlify.app/">Deepak Padhi</a> through 
-      <a href="https://www.linkedin.com/in/mrbriit/">Dr Bright --(Data Scientist)</a>
-     </small>
-  </p>
-  <small align="justify">🚀 A Project Submitted for the partial fulfilment of the degree B.sc CS at 
-    <a href="https://kirticollege.edu.in/">Kirti College</a> during academic year 2022-23
-  </small>
-</div><br/><br/>
+An AI-powered Resume Analyzer that uses Natural Language Processing (NLP) to extract information from resumes, identify skills and keywords, predict suitable job roles, and provide recommendations to help applicants improve their resumes.
 
-## About the Project 🥱
-<div align="center">
-    <br/><img src="https://raw.githubusercontent.com/deepakpadhi986/AI-Resume-Analyzer/main/screenshots/RESUME.png" alt="screenshot" /><br/><br/>
-    <p align="justify"> 
-      A tool which parses information from a resume using natural language processing and finds the keywords, cluster them onto sectors based on their keywords. 
-      And lastly show recommendations, predictions, analytics to the applicant / recruiter based on keyword matching.
-    </p>
-</div>
+---
 
-## Scope 😲
-i. It can be used for getting all the resume data into a structured tabular format and csv as well, so that the organization can use those data for analytics purposes
+📌 About the Project
 
-ii. By providing recommendations, predictions and overall score user can improve their resume and can keep on testing it on our tool
+AI Resume Analyzer is a resume analysis tool designed to help students, job seekers, and recruiters understand resume information.
 
-iii. And it can increase more traffic to our tool because of user section
+It parses uploaded resumes, extracts important details such as basic information, skills, and keywords, and provides recommendations based on keyword matching.
 
-iv. It can be used by colleges to get insight of students and their resume before placements
+The system also provides analytics to help organizations understand applicant data and identify popular career fields.
 
-v. Also, to get analytics for roles which users are mostly looking for
+✨ Features
 
-vi. To improve this tool by getting feedbacks
+👨‍💻 User / Applicant Features
 
-## ✨ Try a Live AI Resume & Career Toolkit
+- Upload and analyze resumes.
+- Extract basic information from resumes.
+- Identify skills and important keywords.
+- Predict suitable job roles and career fields.
+- Recommend additional skills.
+- Suggest courses and certifications.
+- Provide resume improvement tips.
+- Display an overall resume score.
+- Provide interview and resume guidance videos.
 
-Want to explore AI-powered resume analysis without setting up this project locally?
+🔐 Admin Features
 
-<a href="https://www.cvinsight.me/?utm_source=github&utm_medium=affiliate&utm_campaign=deepak">
-  <img src="https://img.shields.io/badge/Try_CVInsight-AI_Resume_%26_Career_Toolkit-6C63FF?style=for-the-badge" alt="Try CVInsight" />
-</a>
+- View applicant information in tabular format.
+- Download applicant data in CSV format.
+- View uploaded resumes.
+- View user feedback and ratings.
+- Analyze applicant information through charts.
 
+📊 Analytics
+
+The system provides visual analytics for:
+
+- User ratings.
+- Predicted job roles.
+- Experience levels.
+- Resume scores.
+- User count.
+- City, state, and country.
+
+📝 Feedback System
+
+- Users can submit feedback.
+- Users can rate the application from 1 to 5.
+- View overall ratings.
+- Review previous user comments.
+
+---
+
+🛠️ Technology Stack
+
+Component| Technology
+Programming Language| Python
+Frontend| Streamlit, HTML, CSS, JavaScript
+Backend| Python, Streamlit
+Database| MySQL
+NLP| NLTK, spaCy
+Resume Parsing| pyresparser
+Data Analysis| Pandas
+Data Visualization| Plotly
+PDF Processing| pdfminer3
+
+---
+
+📂 Project Structure
+
+AI-Resume-Analyzer/
+│
+├── App/
+│   ├── App.py
+│   ├── Courses.py
+│   ├── requirements.txt
+│   ├── Logo/
+│   └── Uploaded_Resumes/
+│
+├── pyresparser/
+│   └── resume_parser.py
+│
+├── screenshots/
+│   ├── admin/
+│   ├── feedback/
+│   └── user/
+│
+├── LICENSE
+├── README.md
+└── RESUME ANALYSER SYNOPSIS.pdf
+
+---
+
+⚙️ Requirements
+
+Install the following software before running the project:
+
+1. Python 3.9.12 or a compatible version.
+2. MySQL.
+3. Visual Studio Code (recommended).
+4. Visual Studio C++ Build Tools.
+
+---
+
+🚀 Installation and Setup
+
+Step 1: Clone the Repository
+
+git clone https://github.com/YOUR-USERNAME/AI-Resume-Analyzer-NLP.git
+
+Step 2: Open the Project Folder
+
+cd AI-Resume-Analyzer-NLP
+
+Step 3: Create a Virtual Environment
+
+python -m venv venvapp
+
+Activate the environment on Windows:
+
+venvapp\Scripts\activate
+
+Step 4: Install Required Packages
+
+cd App
+pip install -r requirements.txt
+
+Step 5: Install spaCy Language Model
+
+python -m spacy download en_core_web_sm
+
+Step 6: Configure MySQL Database
+
+- Open MySQL.
+- Create a database named "cv".
+- Configure your database username and password in "App.py".
+- Make sure your MySQL server is running.
+
+Important: Never upload real database passwords or private credentials to a public GitHub repository.
+
+Step 7: Configure Resume Parser
+
+The project includes a customized "resume_parser.py" file inside the "pyresparser" folder.
+
+Follow the original project's setup instructions to configure the parser in your Python environment.
+
+Step 8: Run the Application
+
+Make sure your virtual environment is activated and your terminal is inside the "App" folder.
+
+Run:
+
+streamlit run App.py
+
+The application should open in your web browser.
+
+---
+
+🎯 Project Objectives
+
+- Automate resume information extraction.
+- Identify important skills and keywords.
+- Help applicants understand their career opportunities.
+- Recommend skills and courses for career improvement.
+- Support recruiters and colleges in analyzing applicant information.
+- Provide useful analytics through data visualization.
+
+---
+
+🔮 Future Scope
+
+- Improve resume parsing accuracy.
+- Add more job categories and career recommendations.
+- Integrate advanced machine learning models.
+- Improve resume scoring and skill matching.
+- Add more career guidance features.
+- Enhance the user interface and analytics dashboard.
+
+---
+
+📸 Screenshots
+
+The project screenshots are available in the "screenshots/" directory.
+
+Explore the following folders:
+
+- "screenshots/user/" – User interface and resume analysis.
+- "screenshots/admin/" – Admin dashboard and analytics.
+- "screenshots/feedback/" – Feedback and rating system.
+
+---
+
+🤝 Contributing
+
+Contributions are welcome!
+
+If you want to improve this project:
+
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Submit a pull request.
+
+---
+
+📄 License
+
+This project includes an MIT License. Refer to the "LICENSE" file for details.
+
+---
+
+🙏 Acknowledgements
+
+This project is based on the open-source AI Resume Analyzer project by Deepak Padhi.
+
+Special acknowledgement to the original project contributors and the developers of:
+
+- pyresparser
+- Streamlit
+- Python
+- NLTK
+- spaCy
+- Pandas
+- Plotly
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
+AI Resume Analyzer – Analyze Your Resume, Discover Your Potential!
